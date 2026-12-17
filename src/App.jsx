@@ -169,7 +169,7 @@ function Pane({ id, children }) {
 }
 
 export default function App() {
-  const dark = useDarkMode()
+  const dark = true // the site is always dark so it looks the same on every device
   const accent = dark ? '#6fd0bb' : '#0f6b5c'
   const [tab, setTab] = useState('projects')
 
